@@ -1,0 +1,48 @@
+views:
+  - type: list
+    name: Fleeting
+    filters:
+      and:
+        - file.tags.contains("fleeting")
+    order:
+      - file.name
+    sort:
+      - property: file.ctime
+        direction: DESC
+    rowHeight: medium
+  - type: list
+    name: Atomic
+    filters:
+      and:
+        - file.tags.contains("atomic")
+    order:
+      - file.name
+    sort:
+      - property: file.ctime
+        direction: DESC
+    markers: bullet
+  - type: list
+    name: Unfiled Literature
+    filters:
+      and:
+        - file.tags.contains("literature/unfiled")
+    order:
+      - file.name
+      - author
+    sort:
+      - property: highlighted_date
+        direction: DESC
+    rowHeight: medium
+  - type: list
+    name: Literature
+    filters:
+      and:
+        - file.tags.contains("literature")
+        - '!file.tags.contains("literature/unfiled")'
+    order:
+      - file.name
+      - author
+    sort:
+      - property: highlighted_date
+        direction: DESC
+    rowHeight: medium

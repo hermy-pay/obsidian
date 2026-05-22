@@ -1,0 +1,6 @@
+---
+up:
+  - "[[Work]]"
+tags:
+  - atomic
+---

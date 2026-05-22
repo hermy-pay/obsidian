@@ -1,0 +1,12 @@
+views:
+  - type: list
+    name: Table
+    filters:
+      and:
+        - file.tags.contains("project")
+    order:
+      - file.name
+      - state
+      - due
+    columnSize:
+      note.state: 106
